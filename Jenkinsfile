@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         VENV_DIR   = 'venv'
-        DEPLOY_DIR = 'C:\jenkins2'
+        DEPLOY_DIR = 'A:\งานเขียนโค้ด\วิชาอาจารย์แว่นสุดหล่อ\jenkins2'
     }
 
     options {
