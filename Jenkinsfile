@@ -3,8 +3,8 @@ pipeline {
 
     environment {
         VENV_DIR   = 'venv'
-        PATH       = "C:\Users\MeowKingKai\AppData\Local\Programs\Python\Python315;${env.PATH}"
-        DEPLOY_DIR = 'A:\งานเขียนโค้ด\วิชาอาจารย์แว่นสุดหล่อ\jenkins2'
+        PATH       = "C:\\Users\\MeowKingKai\\AppData\\Local\\Programs\\Python\\Python315;${env.PATH}"
+        DEPLOY_DIR = 'A:\\งานเขียนโค้ด\\วิชาอาจารย์แว่นสุดหล่อ\\jenkins2'
     }
 
     options {
